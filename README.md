@@ -15,6 +15,8 @@ $$
 
 Halving the step reverses the sign at the origin. Both $g(-1/2)$ and $g(1/2)$ are zero, while $g(0)=1/16$. The second difference is now $-1/8$.
 
+![Integer samples miss the two minima at minus and plus one half.](grid-example.png)
+
 ## The connection to the Riemann hypothesis
 
 Let $F(t,x)=|\xi(\tfrac12+x+it)|^2$. A classical criterion makes the Riemann hypothesis equivalent to convexity in $x$ at every real height $t$. By continuity, this is equivalent to asking whether
@@ -30,5 +32,7 @@ The draft explains why one can restrict the tests to rational heights, dyadic st
 **Scope.** This note explains a known equivalence. It supplies no independent proof of the Riemann hypothesis. Comments on the passage from discrete samples to continuous convexity are welcome.
 
 For the classical criterion and its history, see [Matiyasevich, Saidak and Zvengrowski (2014), p. 190](https://doi.org/10.4064/aa166-2-4). For the definition and symmetry of the completed function, see [NIST DLMF §25.4](https://dlmf.nist.gov/25.4).
+
+[Download the bibliography in BibTeX format](references.bib)
 
 This review draft was prepared with AI assistance. Independent mathematical review remains open.
