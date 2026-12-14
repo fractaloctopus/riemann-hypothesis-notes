@@ -1,0 +1,34 @@
+# Three-point tests for the Riemann xi function
+
+*Integer minima, convexity and the limits of a fixed grid*  
+Research note for discussion · 14 December 2026
+
+Can comparing a point with its two neighbors locate the minimum of a function? For a convex sequence on the integers, the answer is yes. For a continuous function sampled at equally spaced points, the grid can miss both minima.
+
+## A test that misses two minima
+
+Consider $g(x)=(x^2-\tfrac14)^2$. At every integer $k$, the centered second difference is positive.
+
+$$
+g(k+1)-2g(k)+g(k-1)=12k^2+1.
+$$
+
+Halving the step reverses the sign at the origin. Both $g(-1/2)$ and $g(1/2)$ are zero, while $g(0)=1/16$. The second difference is now $-1/8$.
+
+## The connection to the Riemann hypothesis
+
+Let $F(t,x)=|\xi(\tfrac12+x+it)|^2$. A classical criterion makes the Riemann hypothesis equivalent to convexity in $x$ at every real height $t$. By continuity, this is equivalent to asking whether
+
+$$
+F(t,x+h)+F(t,x-h)\ \geq\ 2F(t,x)
+$$
+
+holds for **every** real $t$ and $x$ and **every** $h>0$.
+
+The draft explains why one can restrict the tests to rational heights, dyadic steps $h=2^{-n}$ for integers $n\geq 0$, and grid points $x=kh$ for integers $k$. That still requires infinitely many tests. The polynomial example illustrates the limitation of a single grid for general functions.
+
+**Scope.** This note explains a known equivalence. It supplies no independent proof of the Riemann hypothesis. Comments on the passage from discrete samples to continuous convexity are welcome.
+
+For the classical criterion and its history, see [Matiyasevich, Saidak and Zvengrowski (2014), p. 190](https://doi.org/10.4064/aa166-2-4). For the definition and symmetry of the completed function, see [NIST DLMF §25.4](https://dlmf.nist.gov/25.4).
+
+This review draft was prepared with AI assistance. Independent mathematical review remains open.
