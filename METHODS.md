@@ -1,8 +1,11 @@
 # What would a zero off the critical line force?
 
-**James Ward** · [ORCID](https://orcid.org/0009-0005-2476-7489) · [GitHub](https://github.com/fractaloctopus) · [LinkedIn](https://www.linkedin.com/in/james-ward-3869252b0/)
+**James Ward** · [orcid.org/0009-0005-2476-7489](https://orcid.org/0009-0005-2476-7489) · [github.com/fractaloctopus](https://github.com/fractaloctopus)  
+[linkedin.com/in/james-ward-3869252b0](https://www.linkedin.com/in/james-ward-3869252b0/) · [X @1fractaloctopus](https://x.com/1fractaloctopus)
 
 *Reading note · 22 December 2026 · Factor ForWard architecture and WardXI*
+
+[Reading the seven Millennium notes · Note 01](https://github.com/fractaloctopus/millennium-problem-notes/blob/main/Guide/Guide.md#note-01) · [Zenodo · Guide 1.1 · 10.5281/zenodo.25516724](https://doi.org/10.5281/zenodo.25516724)
 
 The most direct comparison with the theta-lift and tensor arguments is the prime-counting question in my [Millennium Note 01](https://github.com/fractaloctopus/millennium-problem-notes/blob/0b91899c6e8b289b01f33aad356500493308a4e3/Companion/Source/01-riemann.md). The three-point test for Riemann’s xi function asks a related question in a different variable. It moves horizontally at one height in the complex plane. The prime-peak test compares counts at different scales on the number line.
 

@@ -1,11 +1,14 @@
 # Three-point tests for the Riemann xi function
 
-**James Ward** · [ORCID](https://orcid.org/0009-0005-2476-7489) · [GitHub](https://github.com/fractaloctopus) · [LinkedIn](https://www.linkedin.com/in/james-ward-3869252b0/)
+**James Ward** · [orcid.org/0009-0005-2476-7489](https://orcid.org/0009-0005-2476-7489) · [github.com/fractaloctopus](https://github.com/fractaloctopus)  
+[linkedin.com/in/james-ward-3869252b0](https://www.linkedin.com/in/james-ward-3869252b0/) · [X @1fractaloctopus](https://x.com/1fractaloctopus)
 
 *Integer minima, convexity and the limits of a fixed grid*  
 Research note for discussion · 14 December 2026
 
 [Five-page article · Zenodo v3](https://doi.org/10.5281/zenodo.25216906) · [Version history](https://doi.org/10.5281/zenodo.25186698) · [Prime peaks, theta lifts and tensors](METHODS.md)
+
+[Reading the seven Millennium notes · Note 01](https://github.com/fractaloctopus/millennium-problem-notes/blob/main/Guide/Guide.md#note-01) · [Zenodo · Guide 1.1 · 10.5281/zenodo.25516724](https://doi.org/10.5281/zenodo.25516724)
 
 The [Millennium collection](https://github.com/fractaloctopus/millennium-problem-notes/blob/main/READING-LIST.md) cites version 3 in Note 01. The fourth record contains a different fixed-step attachment. Use version 3 for the five-page article.
 
