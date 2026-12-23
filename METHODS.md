@@ -35,6 +35,20 @@ The proposed argument takes an off-line zero to arbitrarily late peaks with a ne
 
 The threshold was chosen after examining data. The [published study](https://doi.org/10.5281/zenodo.25296853) reports seven exceptions to the two-sided separation below 100 and 14,869 passes from 100 through 100 million. The exceptions concern the correction side. The study leaves the eventual lower bound unproved. Its transform argument also calls for independent review.
 
+## Two scores at the same peak
+
+*Update of 23 December 2026*
+
+[Addendum 01A](https://doi.org/10.5281/zenodo.25552379) checks the lower bound on $L$ at 38,001 peaks through 600 million. [Comparison 016](https://doi.org/10.5281/zenodo.25552641) shows why opposite signs in the prime-power weights matter.
+
+In [Comparison 017, pages 3–4](https://github.com/fractaloctopus/millennium-problem-notes/blob/main/Comparison-017/Ward-Comparison-017.pdf), I keep the same peak and follow changes in $U(i)=\theta(2i)-2\theta(i)$. Calling the new score $F_{\mathrm{peak}}$ here distinguishes it from the squared xi magnitude in section 1. At selected peaks the calculation gives
+
+$$
+|L-F_{\mathrm{peak}}-E|\leq 2\log(3p)/\sqrt{p},\qquad E\to -c,\quad c\approx 0.07706002.
+$$
+
+An eventual floor of 0.0233 for the new score would suffice for the old lower bound. At 17 the old test passes and the new one fails. The [104,192-row search](https://github.com/fractaloctopus/millennium-problem-notes/tree/main/Comparison-017) through four billion measures the new score. The old interval calculation still ends at 600 million.
+
 ## 3. Where theta lifts and tensors enter
 
 | Account | What the construction is designed to do |
@@ -45,6 +59,12 @@ The threshold was chosen after examining data. The [published study](https://doi
 The later accounts share a direction of reasoning. They ask which arithmetic discrepancy a hypothetical zero would force and what estimate would exclude it. The Greek letter in $M_\theta$ denotes Chebyshev’s prime-counting function. It has a different meaning from the word *theta* in *theta lift*.
 
 To connect either estimate to Note 01 directly, one would have to derive the required sign for its particular smoothed weights, two later scales and peak selection, with the error controlled after multiplication by $\sqrt p$. No such derivation is given here. This comparison establishes no new proof of RH, equivalence of the constructions or claim of priority.
+
+## 4. What the formal statements add
+
+The [Alpöge–Anonymous–Claude statement](https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/d4095ece07abc1a29b3b774a14932f72dc158b13/statements/ExtendedRiemannHypothesis.lean) removes the pole by including the factor $s-1$. [OpenAI’s family 384](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/docs/384.md) quantifies over continuations away from 1. Inside the open critical strip the extra factor never vanishes. Both address zero location. Neither statement contains the peak bound. [See the evidence and limits](https://github.com/fractaloctopus/millennium-problem-notes/blob/main/Comparison-017/Scope.md).
+
+For the logarithmic rank description in Comparison 016, page 9 and ledger entry O3, use [lines 889–897](https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/build/main.tex#L889-L897) of the cited source.
 
 [Seven Millennium notes and related publications](https://github.com/fractaloctopus/millennium-problem-notes/blob/main/READING-LIST.md) · [Definition and symmetry of xi](https://dlmf.nist.gov/25.4)
 

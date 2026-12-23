@@ -14,6 +14,12 @@ The [Millennium collection](https://github.com/fractaloctopus/millennium-problem
 
 Can comparing a point with its two neighbors locate the minimum of a function? For a convex sequence on the integers, the answer is yes. For a continuous function sampled at equally spaced points, the grid can miss both minima.
 
+## Where the two tests lead · 23 December 2026
+
+[Comparison 017](https://github.com/fractaloctopus/millennium-problem-notes/tree/main/Comparison-017) puts the formal RH statements side by side and asks what they tell us about the selected prime peaks. The [new calculation](METHODS.md#two-scores-at-the-same-peak) separates the bound I still need from the conclusions about zeros.
+
+[Earlier comparison](https://doi.org/10.5281/zenodo.25552641) · [Prime peaks through 600 million](https://doi.org/10.5281/zenodo.25552379) · [Updated ledger](https://github.com/fractaloctopus/millennium-problem-notes/blob/main/Comparison-017/Ledger.csv)
+
 ## A test that misses two minima
 
 Consider $g(x)=(x^2-\tfrac14)^2$. At every integer $k$, the centered second difference is positive.
