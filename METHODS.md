@@ -3,6 +3,16 @@
 **James Ward** · [orcid.org/0009-0005-2476-7489](https://orcid.org/0009-0005-2476-7489) · [github.com/fractaloctopus](https://github.com/fractaloctopus)  
 [linkedin.com/in/james-ward-3869252b0](https://www.linkedin.com/in/james-ward-3869252b0/) · [X @1fractaloctopus](https://x.com/1fractaloctopus)
 
+## A calculation to try · 24 December 2026
+
+[Edition 03](https://doi.org/10.5281/zenodo.25586264) · [Reader’s guide 1.2](https://doi.org/10.5281/zenodo.25586265) · [What changes when I move the reference?](https://doi.org/10.5281/zenodo.25586277) · [Comparison 017](https://doi.org/10.5281/zenodo.25582426)
+
+At 17 subtract 0.00696815 from 0.00703016. The original prime-only margin is positive, about 0.00006201. The score measured from the peak is about −0.00529897. Both the peak and the primes were the same. The definition of the score changed.
+
+[Study 044](https://github.com/fractaloctopus/millennium-problem-notes/tree/main/Edition-03/Companion/Studies/Peaks/044) splits the second score into the history and the later sum. [Study 045](https://github.com/fractaloctopus/millennium-problem-notes/tree/main/Edition-03/Companion/Studies/Peaks/045) extends the sample. [The calculation files](https://github.com/fractaloctopus/millennium-problem-notes/tree/main/Edition-03/Companion/Review) let you repeat the comparison. The eventual bound on the original test remains a separate hypothesis.
+
+## Earlier references
+
 *Reading note · 22 December 2026 · Factor ForWard architecture and WardXI*
 
 [Reading the seven Millennium notes · Note 01](https://github.com/fractaloctopus/millennium-problem-notes/blob/main/Guide/Guide.md#note-01) · [Zenodo · Guide 1.1 · 10.5281/zenodo.25516724](https://doi.org/10.5281/zenodo.25516724)

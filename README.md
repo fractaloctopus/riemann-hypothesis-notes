@@ -3,6 +3,16 @@
 **James Ward** · [orcid.org/0009-0005-2476-7489](https://orcid.org/0009-0005-2476-7489) · [github.com/fractaloctopus](https://github.com/fractaloctopus)  
 [linkedin.com/in/james-ward-3869252b0](https://www.linkedin.com/in/james-ward-3869252b0/) · [X @1fractaloctopus](https://x.com/1fractaloctopus)
 
+## What changed at 17? · 24 December 2026
+
+[Edition 03](https://doi.org/10.5281/zenodo.25586264) · [Reader’s guide 1.2](https://doi.org/10.5281/zenodo.25586265) · [What changes when I move the reference?](https://doi.org/10.5281/zenodo.25586277) · [Comparison 017](https://doi.org/10.5281/zenodo.25582426)
+
+If I keep the peak fixed and change the reference, I can change the sign of the score. The [new study](https://github.com/fractaloctopus/millennium-problem-notes/tree/main/Edition-03/Companion/Studies/Peaks/044) separates what I already knew from what the later primes added. See [the worked example and checks](https://github.com/fractaloctopus/millennium-problem-notes/tree/main/Edition-03) and [the comparison of the two scores](METHODS.md#two-scores-at-the-same-peak).
+
+I used the Factor ForWard architecture and the WardXI engine to follow this question across fields. The original xi article below concerns a different measurement, the spacing of a fixed grid.
+
+## The xi article
+
 *Integer minima, convexity and the limits of a fixed grid*  
 Research note for discussion · 14 December 2026
 
