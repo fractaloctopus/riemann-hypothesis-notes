@@ -5,7 +5,11 @@
 
 ## What changed at 17? · 24 December 2026
 
-[Edition 03](https://doi.org/10.5281/zenodo.25586264) · [Reader’s guide 1.2](https://doi.org/10.5281/zenodo.25586265) · [What changes when I move the reference?](https://doi.org/10.5281/zenodo.25586277) · [Comparison 017](https://doi.org/10.5281/zenodo.25582426)
+[Edition 03](https://doi.org/10.5281/zenodo.25586264) · [Reader’s guide 1.2](https://doi.org/10.5281/zenodo.25586265) · [Moving References 1.1](https://doi.org/10.5281/zenodo.25587172) · [Version 1.0](https://doi.org/10.5281/zenodo.25586277) · [Comparison 017](https://doi.org/10.5281/zenodo.25582426)
+
+At 130, did I keep the prime at 127? With the real primes the reversal can disappear and return. If I keep the earlier history fixed and try one first arrival at a time, the passing lengths form a single interval whenever any pass.
+
+[Moving References 1.1 and the evidence for Study 022](https://github.com/fractaloctopus/millennium-problem-notes/tree/main/Moving-References-1.1)
 
 If I keep the peak fixed and change the reference, I can change the sign of the score. The [new study](https://github.com/fractaloctopus/millennium-problem-notes/tree/main/Edition-03/Companion/Studies/Peaks/044) separates what I already knew from what the later primes added. See [the worked example and checks](https://github.com/fractaloctopus/millennium-problem-notes/tree/main/Edition-03) and [the comparison of the two scores](METHODS.md#two-scores-at-the-same-peak).
 

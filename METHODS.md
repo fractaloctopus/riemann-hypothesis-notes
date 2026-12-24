@@ -5,7 +5,11 @@
 
 ## A calculation to try · 24 December 2026
 
-[Edition 03](https://doi.org/10.5281/zenodo.25586264) · [Reader’s guide 1.2](https://doi.org/10.5281/zenodo.25586265) · [What changes when I move the reference?](https://doi.org/10.5281/zenodo.25586277) · [Comparison 017](https://doi.org/10.5281/zenodo.25582426)
+[Edition 03](https://doi.org/10.5281/zenodo.25586264) · [Reader’s guide 1.2](https://doi.org/10.5281/zenodo.25586265) · [Moving References 1.1](https://doi.org/10.5281/zenodo.25587172) · [Version 1.0](https://doi.org/10.5281/zenodo.25586277) · [Comparison 017](https://doi.org/10.5281/zenodo.25582426)
+
+For the two histories, compare the rows on page 13. Page 21 distinguishes the numerical checks from the Lean arguments.
+
+[Moving References 1.1 and the evidence for Study 022](https://github.com/fractaloctopus/millennium-problem-notes/tree/main/Moving-References-1.1)
 
 At 17 subtract 0.00696815 from 0.00703016. The original prime-only margin is positive, about 0.00006201. The score measured from the peak is about −0.00529897. Both the peak and the primes were the same. The definition of the score changed.
 
